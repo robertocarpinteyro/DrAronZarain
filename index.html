@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Aaron Zarain Rodriguez — Cirujano Endocrinólogo Certificado | Puebla</title>
+  <meta name="description" content="¿Problema en la tiroides? El Dr. Aaron Zarain Rodriguez, Cirujano Endocrinólogo Certificado en Puebla, te da respuestas claras y tratamiento mínimamente invasivo. Agenda tu valoración hoy." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800;900&family=Noto+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ── Reset & Base ─────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Sans', sans-serif;
+      background: #F0FDFA;
+      color: #134E4A;
+      line-height: 1.65;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4 { font-family: 'Figtree', sans-serif; line-height: 1.2; }
+
+    /* ── CSS Variables ────────────────────────────────────────── */
+    :root {
+      --primary:    #0891B2;
+      --primary-d:  #0369A1;
+      --secondary:  #22D3EE;
+      --cta:        #16A34A;
+      --cta-hover:  #15803D;
+      --cta-urgent: #EA580C;
+      --cta-urgent-hover: #C2410C;
+      --bg:         #F0FDFA;
+      --bg2:        #ECFEFF;
+      --text:       #134E4A;
+      --text-muted: #0F766E;
+      --white:      #FFFFFF;
+      --shadow:     0 4px 24px rgba(8,145,178,0.12);
+      --shadow-lg:  0 8px 40px rgba(8,145,178,0.18);
+      --radius:     16px;
+      --z-sticky:   50;
+      --z-modal:    100;
+    }
+
+    /* ── Utility ──────────────────────────────────────────────── */
+    .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+    .section { padding: 72px 0; }
+    .section-sm { padding: 48px 0; }
+    .text-center { text-align: center; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+
+    /* ── Sticky WhatsApp Float ────────────────────────────────── */
+    .wa-float {
+      position: fixed;
+      bottom: 28px;
+      right: 20px;
+      z-index: var(--z-sticky);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #25D366;
+      color: #fff;
+      font-family: 'Figtree', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 14px 20px;
+      border-radius: 50px;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.40);
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      animation: pulse-wa 2.4s infinite;
+    }
+    .wa-float:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(37,211,102,0.50); animation: none; }
+    .wa-float svg { flex-shrink: 0; }
+    @keyframes pulse-wa {
+      0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.40); }
+      50% { box-shadow: 0 4px 32px rgba(37,211,102,0.70); }
+    }
+
+    /* ── Sticky Top Bar ───────────────────────────────────────── */
+    .sticky-bar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: var(--z-sticky);
+      background: rgba(8,145,178,0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      transform: translateY(-100%);
+      transition: transform 0.35s ease;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.18);
+    }
+    .sticky-bar.visible { transform: translateY(0); }
+    .sticky-bar .bar-name {
+      font-family: 'Figtree', sans-serif;
+      font-weight: 700;
+      color: #fff;
+      font-size: 13px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .sticky-bar .bar-cta {
+      background: #EA580C;
+      color: #fff;
+      font-family: 'Figtree', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 9px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background 0.2s;
+      flex-shrink: 0;
+    }
+    .sticky-bar .bar-cta:hover { background: #C2410C; }
+
+    /* ── HERO ─────────────────────────────────────────────────── */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0C4A6E 0%, #0369A1 40%, #0891B2 100%);
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+      padding: 80px 20px 48px;
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    /* Vertical Video Container */
+    .video-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 320px;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.45), 0 0 0 3px rgba(255,255,255,0.15);
+      aspect-ratio: 9/16;
+      background: #0C4A6E;
+      flex-shrink: 0;
+    }
+    .hero-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    /* Placeholder when no video file */
+    .video-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(180deg, #0C4A6E 0%, #0891B2 100%);
+      color: rgba(255,255,255,0.7);
+      font-family: 'Figtree', sans-serif;
+      text-align: center;
+      padding: 24px;
+      gap: 16px;
+    }
+    .video-placeholder svg { opacity: 0.5; }
+    .video-placeholder p { font-size: 13px; opacity: 0.7; line-height: 1.5; }
+
+    /* Unmute Button */
+    .unmute-btn {
+      position: absolute;
+      bottom: 16px;
+      right: 16px;
+      background: rgba(0,0,0,0.65);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1.5px solid rgba(255,255,255,0.25);
+      border-radius: 50px;
+      color: #fff;
+      font-family: 'Figtree', sans-serif;
+      font-weight: 600;
+      font-size: 12px;
+      padding: 8px 14px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.2s, border-color 0.2s;
+      z-index: 5;
+    }
+    .unmute-btn:hover { background: rgba(8,145,178,0.85); border-color: rgba(255,255,255,0.5); }
+    .unmute-btn.active { background: rgba(8,145,178,0.85); border-color: #22D3EE; }
+
+    /* Hero Content */
+    .hero-content { color: #fff; text-align: center; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 50px;
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      font-family: 'Figtree', sans-serif;
+      margin-bottom: 20px;
+      letter-spacing: 0.3px;
+    }
+    .hero-badge span { width: 8px; height: 8px; background: #4ADE80; border-radius: 50%; flex-shrink: 0; animation: blink 1.5s infinite; }
+    @keyframes blink { 0%,100%{opacity:1;} 50%{opacity:0.3;} }
+
+    .hero h1 {
+      font-size: clamp(26px, 5vw, 46px);
+      font-weight: 900;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      letter-spacing: -0.5px;
+    }
+    .hero h1 em { font-style: normal; color: #67E8F9; }
+    .hero-sub {
+      font-size: clamp(15px, 2.5vw, 18px);
+      color: rgba(255,255,255,0.82);
+      max-width: 540px;
+      margin: 0 auto 28px;
+    }
+    .hero-trust {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.65);
+      margin-bottom: 28px;
+    }
+    .hero-trust svg { color: #4ADE80; flex-shrink: 0; }
+
+    .hero-ctas {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #EA580C;
+      color: #fff;
+      font-family: 'Figtree', sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      padding: 16px 32px;
+      border-radius: 12px;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 4px 16px rgba(234,88,12,0.40);
+      letter-spacing: 0.2px;
+      width: 100%;
+      max-width: 340px;
+    }
+    .btn-primary:hover { background: #C2410C; transform: translateY(-1px); box-shadow: 0 6px 24px rgba(234,88,12,0.50); }
+    .btn-primary:active { transform: translateY(0); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.12);
+      border: 1.5px solid rgba(255,255,255,0.40);
+      color: #fff;
+      font-family: 'Figtree', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 28px;
+      border-radius: 12px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.2s, border-color 0.2s;
+      width: 100%;
+      max-width: 340px;
+    }
+    .btn-secondary:hover { background: rgba(255,255,255,0.20); border-color: rgba(255,255,255,0.70); }
+
+    /* ── EMPATHY SECTION ──────────────────────────────────────── */
+    .empathy { background: #fff; }
+    .empathy h2 {
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 800;
+      color: #0C4A6E;
+      margin-bottom: 8px;
+    }
+    .empathy .subtitle {
+      font-size: 16px;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+    }
+    .pain-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+    .pain-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      background: #FEF2F2;
+      border: 1px solid #FECACA;
+      border-radius: 12px;
+      padding: 14px 16px;
+      transition: transform 0.2s;
+    }
+    .pain-item:hover { transform: translateX(4px); }
+    .pain-icon {
+      width: 28px;
+      height: 28px;
+      background: #EF4444;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .pain-item p { font-size: 15px; color: #7F1D1D; font-weight: 500; }
+
+    .good-news {
+      background: linear-gradient(135deg, #ECFDF5, #D1FAE5);
+      border: 1px solid #A7F3D0;
+      border-radius: var(--radius);
+      padding: 28px 24px;
+    }
+    .good-news h3 {
+      font-size: 18px;
+      font-weight: 800;
+      color: #065F46;
+      margin-bottom: 10px;
+    }
+    .good-news p { font-size: 15px; color: #047857; line-height: 1.7; }
+
+    /* ── WHY DOCTOR ───────────────────────────────────────────── */
+    .why-doctor { background: var(--bg); }
+    .section-label {
+      font-family: 'Figtree', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+    .section-title {
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 800;
+      color: #0C4A6E;
+      margin-bottom: 36px;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+    .why-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: #fff;
+      border: 1px solid #BAE6FD;
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 2px 8px rgba(8,145,178,0.06);
+      transition: box-shadow 0.2s, transform 0.2s;
+      cursor: default;
+    }
+    .why-item:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+    .why-check {
+      width: 32px;
+      height: 32px;
+      background: linear-gradient(135deg, #16A34A, #22C55E);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .why-item p { font-size: 15px; font-weight: 500; color: #0C4A6E; }
+    .why-item strong { font-weight: 700; }
+
+    /* ── PROCESS ──────────────────────────────────────────────── */
+    .process { background: linear-gradient(180deg, #0C4A6E 0%, #0369A1 100%); color: #fff; }
+    .process .section-label { color: #67E8F9; }
+    .process .section-title { color: #fff; }
+    .process .section-title span { color: #67E8F9; }
+
+    .steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      position: relative;
+    }
+    .steps::before {
+      content: '';
+      position: absolute;
+      left: 27px;
+      top: 32px;
+      bottom: 32px;
+      width: 2px;
+      background: rgba(103,232,249,0.30);
+    }
+
+    .step {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      padding: 24px 0;
+    }
+    .step-num {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #0891B2, #22D3EE);
+      border: 3px solid rgba(103,232,249,0.40);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Figtree', sans-serif;
+      font-size: 22px;
+      font-weight: 900;
+      color: #fff;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+      box-shadow: 0 4px 16px rgba(8,145,178,0.40);
+    }
+    .step-content h3 {
+      font-size: 18px;
+      font-weight: 800;
+      color: #67E8F9;
+      margin-bottom: 6px;
+    }
+    .step-content p { font-size: 15px; color: rgba(255,255,255,0.80); line-height: 1.65; }
+
+    .process .btn-primary { margin: 40px auto 0; }
+
+    /* ── TESTIMONIALS ─────────────────────────────────────────── */
+    .testimonials { background: #fff; }
+    .testimonials .section-title { margin-bottom: 32px; }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    .testimonial-card {
+      background: var(--bg);
+      border: 1px solid #BAE6FD;
+      border-radius: var(--radius);
+      padding: 24px;
+      position: relative;
+      transition: box-shadow 0.2s;
+    }
+    .testimonial-card:hover { box-shadow: var(--shadow); }
+    .quote-icon {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      color: #BAE6FD;
+    }
+    .stars { display: flex; gap: 3px; margin-bottom: 12px; }
+    .star { color: #F59E0B; }
+    .testimonial-card blockquote {
+      font-size: 15px;
+      color: #0C4A6E;
+      line-height: 1.7;
+      margin-bottom: 16px;
+      font-style: italic;
+    }
+    .testimonial-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #0891B2, #22D3EE);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Figtree', sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      color: #fff;
+      flex-shrink: 0;
+    }
+    .meta-info .name { font-weight: 700; font-size: 14px; color: #0C4A6E; }
+    .meta-info .detail { font-size: 12px; color: var(--text-muted); }
+
+    /* ── FINAL CTA ────────────────────────────────────────────── */
+    .final-cta {
+      background: linear-gradient(135deg, #0C4A6E 0%, #0891B2 100%);
+      color: #fff;
+      text-align: center;
+    }
+    .final-cta h2 {
+      font-size: clamp(24px, 5vw, 40px);
+      font-weight: 900;
+      margin-bottom: 14px;
+    }
+    .final-cta h2 span { color: #67E8F9; }
+    .final-cta p {
+      font-size: clamp(15px, 2.5vw, 17px);
+      color: rgba(255,255,255,0.80);
+      max-width: 540px;
+      margin: 0 auto 12px;
+    }
+    .urgency-text {
+      font-size: 14px;
+      color: rgba(255,255,255,0.60);
+      margin-bottom: 36px;
+    }
+    .final-ctas {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 48px;
+    }
+    .btn-green {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #16A34A;
+      color: #fff;
+      font-family: 'Figtree', sans-serif;
+      font-weight: 800;
+      font-size: 17px;
+      padding: 18px 36px;
+      border-radius: 12px;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      box-shadow: 0 4px 20px rgba(22,163,74,0.40);
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      width: 100%;
+      max-width: 360px;
+    }
+    .btn-green:hover { background: #15803D; transform: translateY(-2px); box-shadow: 0 8px 28px rgba(22,163,74,0.50); }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: center;
+    }
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+      color: rgba(255,255,255,0.82);
+    }
+    .contact-item svg { color: #67E8F9; flex-shrink: 0; }
+
+    .trust-badges {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 36px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255,255,255,0.15);
+    }
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.65);
+      font-weight: 500;
+    }
+    .trust-badge svg { color: #4ADE80; }
+
+    /* ── FOOTER ───────────────────────────────────────────────── */
+    footer {
+      background: #0C4A6E;
+      padding: 20px;
+      text-align: center;
+      font-size: 12px;
+      color: rgba(255,255,255,0.40);
+    }
+
+    /* ── Animations ───────────────────────────────────────────── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .fade-up { transition: none; }
+      .wa-float, .unmute-btn { animation: none; }
+    }
+
+    /* ── Responsive ───────────────────────────────────────────── */
+    @media (min-width: 640px) {
+      .hero-inner { flex-direction: row; align-items: center; gap: 48px; text-align: left; padding-top: 100px; }
+      .hero-content { text-align: left; }
+      .hero-ctas { flex-direction: row; align-items: flex-start; flex-wrap: wrap; }
+      .hero h1 { font-size: clamp(28px, 4vw, 48px); }
+      .btn-primary, .btn-secondary { width: auto; max-width: none; }
+      .video-wrap { max-width: 260px; }
+      .testimonial-grid { grid-template-columns: 1fr 1fr; }
+      .why-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (min-width: 900px) {
+      .hero-inner { gap: 64px; }
+      .video-wrap { max-width: 290px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── Sticky Top Bar ── -->
+  <div class="sticky-bar" id="stickyBar" role="banner">
+    <span class="bar-name">Dr. Aaron Zarain Rodriguez — Cirujano Endocrinólogo</span>
+    <a href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20me%20interesa%20agendar%20una%20valoraci%C3%B3n" class="bar-cta" aria-label="Agendar valoración">Agendar ahora</a>
+  </div>
+
+  <!-- ── WhatsApp Float ── -->
+  <a
+    href="https://wa.me/52XXXXXXXXXX?text=Hola%20Dr.%20Aaron%2C%20me%20interesa%20agendar%20una%20valoraci%C3%B3n%20para%20mi%20tiroides"
+    class="wa-float"
+    target="_blank"
+    rel="noopener"
+    aria-label="Contactar por WhatsApp"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    WhatsApp
+  </a>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- HERO                                           -->
+  <!-- ══════════════════════════════════════════════ -->
+  <section class="hero" id="hero" aria-label="Sección principal">
+    <div class="hero-inner">
+
+      <!-- Video vertical -->
+      <div class="video-wrap" role="region" aria-label="Video de bienvenida">
+        <!--
+          INSTRUCCIÓN: Reemplaza el src con la ruta de tu video.
+          Formatos recomendados: MP4 (H.264), WebM. Relación: 9:16 (vertical).
+          Ejemplo: <source src="video/bienvenida.mp4" type="video/mp4">
+        -->
+        <video
+          id="heroVideo"
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="poster.jpg"
+          aria-label="Video de bienvenida del Dr. Aaron Zarain Rodriguez"
+        >
+          <source src="video/bienvenida.mp4" type="video/mp4" />
+          <!-- Fallback placeholder si no hay video -->
+        </video>
+
+        <!-- Placeholder visual (se oculta cuando carga el video) -->
+        <div class="video-placeholder" id="videoPlaceholder" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          <p>Aquí va tu video de bienvenida<br/>(formato vertical 9:16)</p>
+        </div>
+
+        <!-- Botón Activar/Silenciar Sonido -->
+        <button
+          class="unmute-btn"
+          id="unmuteBtn"
+          aria-label="Activar sonido del video"
+          title="Activar sonido"
+        >
+          <!-- Icono mute (por defecto) -->
+          <svg id="iconMuted" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+          <!-- Icono sound (oculto) -->
+          <svg id="iconSound" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          <span id="unmuteLbl">Activar sonido</span>
+        </button>
+      </div>
+
+      <!-- Hero Copy -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span aria-hidden="true"></span>
+          Cirujano Endocrinólogo Certificado · Puebla
+        </div>
+
+        <h1>
+          ¿Te diagnosticaron<br/>
+          un problema en la<br/>
+          <em>tiroides</em> y no sabes<br/>
+          qué sigue?
+        </h1>
+
+        <p class="hero-sub">
+          Nódulo, bocio, hipertiroidismo o cáncer de tiroides&nbsp;— mereces respuestas claras y un especialista que te cuide de verdad.
+        </p>
+
+        <div class="hero-trust">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          100% Confidencial &nbsp;·&nbsp; Respuesta en menos de 2 hrs
+        </div>
+
+        <div class="hero-ctas">
+          <a
+            href="https://wa.me/52XXXXXXXXXX?text=Hola%20Dr.%20Aaron%2C%20quiero%20agendar%20mi%20valoraci%C3%B3n"
+            class="btn-primary"
+            aria-label="Agendar valoración por WhatsApp"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Agendar Valoración
+          </a>
+          <a href="tel:+52XXXXXXXXXX" class="btn-secondary" aria-label="Llamar al consultorio">
+            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 11.9a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6.07 6.07l.98-.98a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Llamar Ahora
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Scroll indicator -->
+    <div style="position:absolute;bottom:20px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:4px;color:rgba(255,255,255,0.45);font-size:11px;font-family:'Figtree',sans-serif;" aria-hidden="true">
+      <span>Ver más</span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="animation:bounce 1.6s infinite"><polyline points="6 9 12 15 18 9"/></svg>
+    </div>
+    <style>@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(5px);}}</style>
+  </section>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- EMPATHY — Lo que sientes                       -->
+  <!-- ══════════════════════════════════════════════ -->
+  <section class="empathy section" id="empathy" aria-labelledby="empathy-title">
+    <div class="container">
+      <div class="fade-up">
+        <p class="section-label">Sé exactamente cómo te sientes</p>
+        <h2 id="empathy-title">Tal vez en este momento estás pensando…</h2>
+        <p class="subtitle">Y es completamente normal. Cada uno de estos miedos tiene solución.</p>
+
+        <div class="pain-list" role="list">
+          <div class="pain-item" role="listitem">
+            <div class="pain-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </div>
+            <p>Me dijeron que "hay algo" en mi tiroides y <strong>no entiendo qué significa</strong></p>
+          </div>
+          <div class="pain-item" role="listitem">
+            <div class="pain-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </div>
+            <p>Tengo miedo de quedarme con una <strong>cicatriz visible en el cuello</strong></p>
+          </div>
+          <div class="pain-item" role="listitem">
+            <div class="pain-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </div>
+            <p>Me preocupa <strong>perder la voz</strong> después de la cirugía</p>
+          </div>
+          <div class="pain-item" role="listitem">
+            <div class="pain-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </div>
+            <p>No sé si <strong>realmente necesito operarme</strong> o puedo esperar</p>
+          </div>
+          <div class="pain-item" role="listitem">
+            <div class="pain-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </div>
+            <p>He ido con varios doctores y <strong>cada uno me dice algo diferente</strong></p>
+          </div>
+        </div>
+
+        <div class="good-news" role="note">
+          <h3>La buena noticia</h3>
+          <p>
+            La cirugía de tiroides ha cambiado completamente. Con técnicas mínimamente invasivas, hoy es posible operar con <strong>incisiones pequeñas, recuperación rápida y cicatrices casi imperceptibles</strong>&nbsp;— en manos del especialista correcto.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- WHY DOCTOR                                     -->
+  <!-- ══════════════════════════════════════════════ -->
+  <section class="why-doctor section" id="doctor" aria-labelledby="why-title">
+    <div class="container">
+      <div class="fade-up">
+        <p class="section-label">Por qué el Dr. Aaron Zarain</p>
+        <h2 id="why-title" class="section-title">Especialista en quien puedes <span style="color:var(--primary)">confiar</span></h2>
+
+        <div class="why-grid" role="list">
+          <div class="why-item" role="listitem">
+            <div class="why-check" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <p><strong>Cirujano Endocrinólogo</strong> Certificado</p>
+          </div>
+          <div class="why-item" role="listitem">
+            <div class="why-check" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <p><strong>+300 cirugías</strong> de tiroides exitosas</p>
+          </div>
+          <div class="why-item" role="listitem">
+            <div class="why-check" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <p>Especialista en <strong>técnicas mínimamente invasivas</strong></p>
+          </div>
+          <div class="why-item" role="listitem">
+            <div class="why-check" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <p><strong>+10 años</strong> de experiencia clínica</p>
+          </div>
+          <div class="why-item" role="listitem">
+            <div class="why-check" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <p>Quirófano <strong>certificado en Hospital</strong> de prestigio</p>
+          </div>
+          <div class="why-item" role="listitem">
+            <div class="why-check" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <p><strong>COFEPRIS Autorizado</strong> · Cédula: [XXXXXX]</p>
+          </div>
+        </div>
+
+        <div style="text-align:center;margin-top:36px;">
+          <a
+            href="https://wa.me/52XXXXXXXXXX?text=Hola%20Dr.%20Aaron%2C%20quiero%20agendar%20mi%20valoraci%C3%B3n"
+            class="btn-primary"
+            style="display:inline-flex;width:auto;"
+            aria-label="Agendar valoración"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Agendar Mi Valoración
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- PROCESS                                        -->
+  <!-- ══════════════════════════════════════════════ -->
+  <section class="process section" id="proceso" aria-labelledby="process-title">
+    <div class="container">
+      <div class="fade-up text-center" style="margin-bottom:40px;">
+        <p class="section-label" style="color:#67E8F9;">Proceso claro y sin sorpresas</p>
+        <h2 id="process-title" class="section-title" style="color:#fff;">Cómo es el <span>proceso</span></h2>
+      </div>
+
+      <div class="steps fade-up" role="list">
+
+        <div class="step" role="listitem">
+          <div class="step-num" aria-hidden="true">1</div>
+          <div class="step-content">
+            <h3>Valoración</h3>
+            <p>Consulta de 30–40 min. Diagnóstico claro, sin tecnicismos, con un plan personalizado para tu caso. Sin prisa, con todas tus preguntas respondidas.</p>
+          </div>
+        </div>
+
+        <div class="step" role="listitem">
+          <div class="step-num" aria-hidden="true">2</div>
+          <div class="step-content">
+            <h3>Cirugía (si aplica)</h3>
+            <p>Mínimamente invasiva. Anestesia general. Duración: 1–2 hrs. Sales el mismo día o al día siguiente. Incisión pequeña, recuperación rápida.</p>
+          </div>
+        </div>
+
+        <div class="step" role="listitem">
+          <div class="step-num" aria-hidden="true">3</div>
+          <div class="step-content">
+            <h3>Recuperación</h3>
+            <p>3–7 días en casa. Seguimiento incluido. Línea directa con el Dr. Aaron Zarain para cualquier duda durante tu recuperación.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align:center;">
+        <a
+          href="https://wa.me/52XXXXXXXXXX?text=Hola%20Dr.%20Aaron%2C%20quiero%20agendar%20mi%20primera%20cita"
+          class="btn-primary"
+          style="display:inline-flex;margin-top:40px;"
+          aria-label="Quiero agendar mi cita"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 11.9a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6.07 6.07l.98-.98a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Quiero Agendar Mi Cita
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- TESTIMONIALS                                   -->
+  <!-- ══════════════════════════════════════════════ -->
+  <section class="testimonials section" id="testimonios" aria-labelledby="test-title">
+    <div class="container">
+      <div class="fade-up">
+        <p class="section-label">Pacientes reales</p>
+        <h2 id="test-title" class="section-title">Lo que dicen quienes ya <span style="color:var(--primary)">dieron el paso</span></h2>
+
+        <div class="testimonial-grid" role="list">
+
+          <article class="testimonial-card" role="listitem">
+            <div class="quote-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            </div>
+            <div class="stars" aria-label="5 estrellas">
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote>
+              "Tenía mucho miedo a la operación, especialmente a quedarme con cicatriz. El Dr. Zarain me explicó todo con calma y la recuperación fue mucho más rápida de lo que imaginé. Hoy me siento increíble y la cicatriz es casi imperceptible."
+            </blockquote>
+            <div class="testimonial-meta">
+              <div class="avatar" aria-hidden="true">M</div>
+              <div class="meta-info">
+                <p class="name">María G., 43 años</p>
+                <p class="detail">Tiroidectomía · Puebla</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card" role="listitem">
+            <div class="quote-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            </div>
+            <div class="stars" aria-label="5 estrellas">
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote>
+              "Había visto a otros dos médicos y ninguno me daba respuestas concretas. En mi primera cita con el Dr. Zarain entendí exactamente qué tenía y qué opciones tenía. Su tranquilidad y conocimiento me dieron mucha confianza."
+            </blockquote>
+            <div class="testimonial-meta">
+              <div class="avatar" aria-hidden="true">R</div>
+              <div class="meta-info">
+                <p class="name">Roberto P., 38 años</p>
+                <p class="detail">Nódulo tiroideo · Puebla</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card" role="listitem">
+            <div class="quote-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            </div>
+            <div class="stars" aria-label="5 estrellas">
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote>
+              "Fui diagnosticada con cáncer de tiroides y estaba aterrada. El Dr. Zarain me operó y hoy llevo 2 años de seguimiento sin complicaciones. Sin su habilidad y paciencia, no sé dónde estaría. Totalmente recomendado."
+            </blockquote>
+            <div class="testimonial-meta">
+              <div class="avatar" aria-hidden="true">A</div>
+              <div class="meta-info">
+                <p class="name">Ana L., 51 años</p>
+                <p class="detail">Tiroidectomía total · Puebla</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card" role="listitem">
+            <div class="quote-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            </div>
+            <div class="stars" aria-label="5 estrellas">
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg class="star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote>
+              "Salí del quirófano el mismo día de la cirugía. No podía creerlo. La atención fue excelente desde el primer momento. El Dr. me llamó personalmente durante mi recuperación para ver cómo estaba."
+            </blockquote>
+            <div class="testimonial-meta">
+              <div class="avatar" aria-hidden="true">C</div>
+              <div class="meta-info">
+                <p class="name">Carlos M., 45 años</p>
+                <p class="detail">Bocio tiroideo · Tlaxcala</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- FINAL CTA                                      -->
+  <!-- ══════════════════════════════════════════════ -->
+  <section class="final-cta section" id="cita" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="fade-up">
+        <h2 id="cta-title">Da el <span>primer paso</span> hoy</h2>
+
+        <p>Cada día que pospones la valoración es un día más de incertidumbre que no necesitas vivir.</p>
+        <p>Una consulta puede darte las respuestas que llevas meses buscando.</p>
+        <p class="urgency-text">Atención: cupos de valoración limitados por semana</p>
+
+        <div class="final-ctas">
+          <a
+            href="https://wa.me/52XXXXXXXXXX?text=Hola%20Dr.%20Aaron%2C%20quiero%20agendar%20mi%20cita%20de%20valoraci%C3%B3n"
+            class="btn-green"
+            aria-label="Agendar cita ahora por WhatsApp"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Agendar Cita Ahora
+          </a>
+          <a href="tel:+52XXXXXXXXXX" class="btn-secondary" style="max-width:360px;width:100%;" aria-label="Llamar al consultorio">
+            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 11.9a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6.07 6.07l.98-.98a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Llamar: XXX XXX XXXX
+          </a>
+        </div>
+
+        <div class="contact-info" role="list" aria-label="Información de contacto">
+          <div class="contact-item" role="listitem">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>[Dirección], Puebla</span>
+          </div>
+          <div class="contact-item" role="listitem">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Lunes–Viernes: 9:00 – 6:00 PM</span>
+          </div>
+          <div class="contact-item" role="listitem">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span>WhatsApp: XXX XXX XXXX</span>
+          </div>
+        </div>
+
+        <div class="trust-badges" role="list" aria-label="Certificaciones">
+          <div class="trust-badge" role="listitem">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            COFEPRIS Autorizado
+          </div>
+          <div class="trust-badge" role="listitem">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Cédula Profesional Verificada
+          </div>
+          <div class="trust-badge" role="listitem">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            100% Confidencial
+          </div>
+          <div class="trust-badge" role="listitem">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Respuesta en &lt;2 hrs
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer role="contentinfo">
+    <p>© 2025 Dr. Aaron Zarain Rodriguez — Cirujano Endocrinólogo Certificado, Puebla, México</p>
+    <p style="margin-top:6px;">Perfil profesional en <a href="https://www.doctoralia.com.mx/aaron-zarain-rodriguez/cirujano-general-cirujano-bariatra/puebla" style="color:rgba(255,255,255,0.45);text-decoration:underline;" target="_blank" rel="noopener">Doctoralia</a></p>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- JAVASCRIPT                                     -->
+  <!-- ══════════════════════════════════════════════ -->
+  <script>
+    // ── Sticky bar on scroll ──────────────────────
+    const stickyBar = document.getElementById('stickyBar');
+    const hero = document.getElementById('hero');
+    const heroObserver = new IntersectionObserver(
+      ([entry]) => {
+        stickyBar.classList.toggle('visible', !entry.isIntersecting);
+      },
+      { threshold: 0.1 }
+    );
+    heroObserver.observe(hero);
+
+    // ── Unmute / Mute button ──────────────────────
+    const video = document.getElementById('heroVideo');
+    const unmuteBtn = document.getElementById('unmuteBtn');
+    const iconMuted = document.getElementById('iconMuted');
+    const iconSound = document.getElementById('iconSound');
+    const unmuteLbl = document.getElementById('unmuteLbl');
+    const placeholder = document.getElementById('videoPlaceholder');
+
+    // Hide placeholder if video loads
+    if (video) {
+      video.addEventListener('loadeddata', () => {
+        if (placeholder) placeholder.style.display = 'none';
+      });
+      video.addEventListener('error', () => {
+        if (placeholder) placeholder.style.display = 'flex';
+        video.style.display = 'none';
+      });
+    }
+
+    unmuteBtn.addEventListener('click', () => {
+      if (!video || video.style.display === 'none') return;
+      video.muted = !video.muted;
+      const muted = video.muted;
+      iconMuted.style.display = muted ? 'block' : 'none';
+      iconSound.style.display = muted ? 'none' : 'block';
+      unmuteLbl.textContent = muted ? 'Activar sonido' : 'Silenciar';
+      unmuteBtn.classList.toggle('active', !muted);
+      unmuteBtn.setAttribute('aria-label', muted ? 'Activar sonido del video' : 'Silenciar video');
+    });
+
+    // ── Scroll fade-up ────────────────────────────
+    const fadeEls = document.querySelectorAll('.fade-up');
+    if ('IntersectionObserver' in window) {
+      const fadeObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              fadeObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      );
+      fadeEls.forEach(el => fadeObserver.observe(el));
+    } else {
+      fadeEls.forEach(el => el.classList.add('visible'));
+    }
+
+    // ── Reduced motion ────────────────────────────
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      fadeEls.forEach(el => el.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>
